@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhon Shoe Sports Apparel NJ</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="fade-in">
+
+<div class="random-lightning"></div>
+
+<section class="hero">
+  <h1 class="hero-title">⚡ Dhon Shoe Sports Apparel ⚡</h1>
+  <p class="hero-sub">Feel like the Thunder!</p>
+</section>
+
+<div class="brand-buttons">
+  <button class="brand-btn all-btn" onclick="filterBrand('All')">All</button>
+  <button class="brand-btn" onclick="filterBrand('Nike')">
+    <img src="shoes/nikelogo.gif" alt="Nike Logo" class="brand-gif">
+  </button>
+  <button class="brand-btn" onclick="filterBrand('Adidas')">
+    <img src="shoes/adidaslogo2.gif" alt="Adidas Logo" class="brand-gif">
+  </button>
+</div>
+
+<section class="products-section">
+  <h2 class="section-title">Products</h2>
+  <div class="product-grid" id="productGrid">
+    
+  </div>
+</section>
+
+<img src="shoes/nike.gif" class="floating-swoosh" alt="Nike Logo">
+<img src="shoes/ADIDAS.gif" class="floating-adidas" alt="Adidas Logo">
+
+<div class="cart-icon" onclick="openCart()">🛒 <span id="cartCount">0</span></div>
+
+<div class="cart-popup" id="cartPopup">
+  <div class="cart-box">
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+    <h3>Payment Methods</h3>
+    <div class="payment-methods">
+      <img src="shoes/cash on delivery.gif" alt="Cash on Delivery">
+      <img src="shoes/credit card.gif" alt="Credit Card">
+      <img src="shoes/Gcash.gif" alt="Gcash">
+      <img src="shoes/maya.gif" alt="Maya">
+    </div>
+    <button class="confirm-btn" onclick="confirmPurchase()">Confirm Purchase</button>
+    <button class="close-btn" onclick="closeCart()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
